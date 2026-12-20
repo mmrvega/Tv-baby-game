@@ -1,0 +1,6 @@
+{
+  "name": "BabyPop TV",
+  "description": "A joyful Android TV baby remote playground where every button triggers colorful nursery animations, cute toys, and gentle musical sounds while silencing power-off sounds inside the app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

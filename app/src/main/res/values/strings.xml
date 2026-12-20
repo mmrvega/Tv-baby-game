@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">BabyPop TV</string>
+    <string name="tv_welcome_hint">Press any remote button or tap!</string>
+    <string name="power_silenced_title">Night-night blocked</string>
+    <string name="power_silenced_badge">Silent Power</string>
+    <string name="parent_hold_label">Hold for Parents</string>
+    <string name="parent_title">Parent Controls</string>
+    <string name="parent_subtitle">Safe playground settings for your little one</string>
+    <string name="setting_power_mute_title">Disable power-off sound</string>
+    <string name="setting_power_mute_desc">Silences power, sleep &amp; mute key clicks inside BabyPop TV, turns off Android navigation ticks, and immediately halts app audio on screen-off events. Hardware TV speaker chimes outside Android cannot be blocked by apps.</string>
+    <string name="setting_sound_title">Baby toy sounds</string>
+    <string name="setting_sound_desc">Play gentle chimes, pops &amp; squeaks for every button</string>
+    <string name="setting_volume_label">Soft volume cap</string>
+    <string name="setting_theme_title">Playground mood</string>
+    <string name="setting_theme_sunny">Sunny Day</string>
+    <string name="setting_theme_cozy">Cozy Night</string>
+    <string name="setting_keep_awake_title">Keep TV awake</string>
+    <string name="setting_keep_awake_desc">Prevents idle sleep &amp; screen-off chimes while playing</string>
+    <string name="setting_lock_keys_title">Baby remote lock</string>
+    <string name="setting_lock_keys_desc">Keeps Back, Menu &amp; Power keys safely inside the toybox</string>
+    <string name="setting_show_pad_title">On-screen toy remote</string>
+    <string name="setting_show_pad_desc">Show colorful touch buttons for tablets, phones &amp; testing</string>
+    <string name="action_back_to_play">Back to Play</string>
+    <string name="action_exit_app">Exit App</string>
+    <string name="action_test_sound">Chime Test</string>
+    <string name="cd_parent_lock">Hold two seconds to open parent controls</string>
+    <string name="cd_close_settings">Close parent controls</string>
+    <string name="cd_remote_button">Play button %1$s</string>
+    <string name="cd_baby_duck">Smiling rubber duck toy</string>
+    <string name="cd_baby_bear">Waving plush teddy bear</string>
+    <string name="cd_baby_cloud">Smiling rainbow cloud</string>
+    <string name="cd_silent_power">Silent power button badge</string>
+    <string name="cd_sound_wave">Sound indicator</string>
+    <string name="cd_toy_pad_toggle">Toggle on-screen toy remote</string>
+</resources>
